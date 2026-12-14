@@ -1,0 +1,67 @@
+{
+  "sourceSetId": "play-internal-7153a57",
+  "preparedDate": "2026-12-15",
+  "status": "LOCAL_PREPARATION_NOT_PUBLISHED",
+  "applicationId": "com.jraestudio.chess50",
+  "applicationSourceCheckpoint": "7153a57",
+  "applicationVersionCode": null,
+  "applicationVersionName": null,
+  "deliveredPayloadComparison": "PENDING_SEPARATELY_AUTHORIZED_RELEASE_BUILD",
+  "sourceArchives": [
+    {
+      "file": "stockfish-lite-native-arm64.zip",
+      "bytes": 1395575,
+      "sha256": "66cc189facb38a50df37692742b455446935648601dcef935de832e04188944c",
+      "revision": "0d5dd7944f88c817c07a26bc4fb1905d5f9c46d6"
+    },
+    {
+      "file": "berserk-14-native-arm64.zip",
+      "bytes": 18314680,
+      "sha256": "21025c1e65250d8d803439d6c72142b81ac7737d53fd523c3f1ec89ac9c86eca",
+      "revision": "8ae895a6151695be4a50d4fb65b0c131659c513a"
+    },
+    {
+      "file": "stockfish-js-19.0.1-lite-single.zip",
+      "bytes": 1350089,
+      "sha256": "7f511224d351981d10387fc2672a1e5204a237cd23c0a74afca9f20dfb78e526",
+      "revision": "0d5dd7944f88c817c07a26bc4fb1905d5f9c46d6"
+    }
+  ],
+  "acceptedPayloads": [
+    {
+      "engine": "stockfish-baseline",
+      "path": "lib/arm64-v8a/libchess50_sf_baseline.so",
+      "sha256": "22e40a8895ea0f897aa6bb57a4c2f6233faad5822f401185d6ac826e67b30c37"
+    },
+    {
+      "engine": "stockfish-dotprod",
+      "path": "lib/arm64-v8a/libchess50_sf_dotprod.so",
+      "sha256": "c8619c9d338dbf3481d3f890f30ff45836953c2ba9aac5efce66edbdaccd37a7"
+    },
+    {
+      "engine": "arasan",
+      "path": "lib/arm64-v8a/libchess50_arasan.so",
+      "sha256": "6caf06c3df3e0f22db028452a6ff1a894a5d86b2d9586136a3aa7f9dcc844ecf"
+    },
+    {
+      "engine": "arasan-network",
+      "path": "assets/network/arasanv8-20260622.nnue",
+      "sha256": "b42f9e13a37debb4af425d2ca74b5edff1d8034a616806bccdb67b79530201ac"
+    },
+    {
+      "engine": "berserk",
+      "path": "lib/arm64-v8a/libchess50_berserk.so",
+      "sha256": "7b4936e7df2925422075fcdbb924f5159cfa4794168330f5111191738aea533f"
+    },
+    {
+      "engine": "stockfish-js",
+      "path": "assets/public/stockfish/stockfish-19-lite-single.js",
+      "sha256": "ccb130d7ff29408531c47d859a49f91d59d4f482d05a53eb1a3231a4f624c91a"
+    },
+    {
+      "engine": "stockfish-js",
+      "path": "assets/public/stockfish/stockfish-19-lite-single.wasm",
+      "sha256": "ee4f115bdb2d32cadf96cada104a05b5ec257d7ad6f57582190b49bc71f096de"
+    }
+  ]
+}
